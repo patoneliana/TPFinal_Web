@@ -5,35 +5,23 @@ import io.cucumber.java.en.And;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import lippia.web.services.InventoryService;
-import lippia.web.services.LoginService;
+//import lippia.web.services.LoginService;
 
 public class InventorySteps extends PageSteps {
-    @Then("^el usuario visualiza la Homepage$")
+
+    @Then("^se verifica que el usuario este en el main page")
     public void homepage() {
-        InventoryService.verifyHomePage();
+        InventoryService.verifica("homepage");
     }
 
     @When("^el usuario agrega el producto \"Sauce Labs Backpack\" al carrito$")
-    public void agregar_product() {
-        InventoryService.agregarproducto();
-    }
-
-    @Then("^el contador del carrito muestra \"1\"$")
-    public void producto_agregado() {
-        InventoryService.verifyAddedProduct();
-    }
+    public void agregar_product() { InventoryService.manejarProducto(true); }
 
     @When("^el usuario hace click en el botón \"Remove\"$")
-    public void eliminar_product() {
-        InventoryService.eliminarproducto();
-    }
+    public void eliminar_product() { InventoryService.manejarProducto(false); }
 
-    @Then("^El usuario verifica que no existen productos agregados en el carrito$")
-    public void producto_eliminado() {
-        InventoryService.verifyRemovedProduct();
-    }
-    @And("el usuario agrega dos productos al carrito")
-    public void agregaDosProductosAlCarrito() {
-        InventoryService.agregarDosProductos();
-    }
+    @Then("^se verifica el carrito")
+    public void producto_agregado() {InventoryService.verifica("producto") ; }
+
+
 }

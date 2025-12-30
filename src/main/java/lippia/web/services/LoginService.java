@@ -20,15 +20,15 @@ public class LoginService extends ActionManager {
         click(LoginConstants.BUTTON_LOGIN_XPATH);
     }
 
-    public static void visualizarMensajeError(String mensajeEsperado) {
-        waitPresence(LoginConstants.TEXT_MESSAGE_XPATH);
-        String mensajeActual = getText(LoginConstants.TEXT_MESSAGE_XPATH);
-        Assert.assertEquals(
-                mensajeActual,
-                mensajeEsperado,
-                "El mensaje de error no coincide"
-        );
-    }
+//    public static void visualizarMensajeError(String mensajeEsperado) {
+//        waitPresence(LoginConstants.TEXT_MESSAGE_XPATH);
+//        String mensajeActual = getText(LoginConstants.TEXT_MESSAGE_XPATH);
+//        Assert.assertEquals(
+//                mensajeActual,
+//                mensajeEsperado,
+//                "El mensaje de error no coincide"
+//        );
+//    }
 
 
 }

@@ -1,10 +1,8 @@
 {
   "browserName": "chrome",
-
   "goog:chromeOptions": {
     "args": [
-      "--incognito",
-      "--disable-infobars",
+      "disable-infobars",
       "--no-sandbox",
       "--disable-dev-shm-usage",
       "--test-type",
@@ -12,19 +10,16 @@
       "--start-maximized",
       "--disable-blink-features=AutomationControlled",
       "--disable-notifications",
-      "--disable-save-password-bubble",
-      "--disable-features=PasswordLeakDetection",
-      "--disable-features=AutofillServerCommunication"
+      "--disable-popup-blocking",
+      "--incognito"
     ],
     "extensions": [],
     "prefs": {
       "printing.enabled": false,
       "credentials_enable_service": false,
-      "profile.password_manager_enabled": false,
-      "profile.password_manager_leak_detection_enabled": false
+      "profile.password_manager_enabled": false
     }
   },
-
   "platform": "ANY",
   "recordVideo": "false"
 }

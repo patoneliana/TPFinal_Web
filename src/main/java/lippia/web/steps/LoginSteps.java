@@ -18,11 +18,4 @@ public class LoginSteps extends PageSteps {
 
         LoginService.clickLoginButton();
     }
-
-    @Then("^el usuario visualiza el mensaje de error \"(.*)\"$")
-    public void mensajeDeError(String mensajeEsperado) {
-        LoginService.visualizarMensajeError(mensajeEsperado);
-    }
-
-
 }

@@ -48,7 +48,7 @@
           </li>
             <li class="m-r-10">
                 <a href="#">
-                    <span class="badge badge-primary">dic 28, 2025 11:41:03 p.ÿm.</span>
+                    <span class="badge badge-primary">dic 30, 2025 09:32:32 a.Â m.</span>
                 </a>
             </li>
         </ul>
@@ -115,8 +115,9 @@
 					<i class="fa fa-tag"></i>
 					</a>
 					<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
-						<a class="dropdown-item" href="#">@Checkout</a>
-						<a class="dropdown-item" href="#">@Compra_completa</a>
+						<a class="dropdown-item" href="#">@Carrito</a>
+						<a class="dropdown-item" href="#">@Smoke</a>
+						<a class="dropdown-item" href="#">@Compra_fallida_nombre</a>
 					</ul>
 				</li>
 			</ul>
@@ -125,29 +126,29 @@
 			<ul class="test-list-item">
 				<li class="test-item"  status="pass" test-id="1"
 					author=""
-					tag="@Checkout"
+					tag="@Carrito"
 					device="">
 					<div class="status-avatar pass-bg">
 						<i class="fa fa-check text-white"></i>
 					</div>
 					<div class="open-test">
 						<div class="test-detail">
-							<p class="name">Compra de productos completa</p>
-							<p class="duration text-sm">0h 0m 18s+17ms</p>
-							<span class="datetime">23:41:10 p.ÿm.</span>
+							<p class="name">Carrito de compras</p>
+							<p class="duration text-sm">0h 0m 5s+40ms</p>
+							<span class="datetime">09:32:36 a.Â m.</span>
 						</div>
 					</div>
 					<div class="test-contents d-none">
 						<div class="detail-head">
 							<div class="p-v-10 d-inline-block">
 								<div class="info">
-									<h5 class="test-status text-pass">Compra de productos completa</h5>
-									<span class='badge badge-success'>12.28.2025 23:41:10</span>
-									<span class='badge badge-danger'>12.28.2025 23:41:28</span>
-									<span class='badge badge-default'>0h 0m 18s+17ms</span>
+									<h5 class="test-status text-pass">Carrito de compras</h5>
+									<span class='badge badge-success'>12.30.2025 09:32:36</span>
+									<span class='badge badge-danger'>12.30.2025 09:32:41</span>
+									<span class='badge badge-default'>0h 0m 5s+40ms</span>
 								</div>
 								<div class="m-t-15">
-			<span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> @Checkout</span>
+			<span class="badge badge-pill badge-default"><i class="fa fa-tag"></i> @Carrito</span>
 								</div>
 								<div class="m-t-10 m-l-5">
 									
@@ -159,7 +160,7 @@
 	<div class="card">
 		<div class="card-header" role="tab">
 			<div class="card-title pl-3">
-				<div class="node">Compra completa y validaci¢n de datos</div>
+				<div class="node">Compra fallida por nombre incompleto</div>
 				<div class="status-avatar float-left pass-bg">
 					<i class="fa fa-check text-white"></i>
 				</div>
@@ -171,7 +172,7 @@
 								<span class="alert-icon pass-bg">
 									<i class="fa fa-check text-white"></i>
 								</span>
-								<span>Given el usuario ingresa con usuario standard_user y contrase¤a secret_sauce</span>
+								<span>Given el usuario ingresa con usuario standard_user y contraseÃ±a secret_sauce</span>
 							</div>
 				<div class="details"></div>
 							<div class="d-flex align-items-center justify-content-start and" title="LoginSteps.click()">
@@ -181,46 +182,39 @@
 								<span>And el usuario hace click en el boton "Login"</span>
 							</div>
 				<div class="details"></div>
-							<div class="d-flex align-items-center justify-content-start and" title="InventorySteps.agregaDosProductosAlCarrito()">
+							<div class="d-flex align-items-center justify-content-start then" title="CheckoutSteps.visualizaSideBarMenu()">
 								<span class="alert-icon pass-bg">
 									<i class="fa fa-check text-white"></i>
 								</span>
-								<span>And el usuario agrega dos productos al carrito</span>
+								<span>Then se verifica que el usuario este en el home page</span>
 							</div>
 				<div class="details"></div>
-							<div class="d-flex align-items-center justify-content-start when" title="CheckoutSteps.iniciarElCheckout()">
+							<div class="d-flex align-items-center justify-content-start when" title="InventorySteps.agregar_product()">
 								<span class="alert-icon pass-bg">
 									<i class="fa fa-check text-white"></i>
 								</span>
-								<span>When el usuario inicia el checkout</span>
+								<span>When el usuario agrega el producto "Sauce Labs Backpack" al carrito</span>
+							</div>
+				<div class="details"></div>
+							<div class="d-flex align-items-center justify-content-start and" title="CheckoutSteps.iniciarElCheckout()">
+								<span class="alert-icon pass-bg">
+									<i class="fa fa-check text-white"></i>
+								</span>
+								<span>And el usuario inicia el checkout</span>
 							</div>
 				<div class="details"></div>
 							<div class="d-flex align-items-center justify-content-start and" title="CheckoutSteps.completarLosDatosPersonales(String,String,String)">
 								<span class="alert-icon pass-bg">
 									<i class="fa fa-check text-white"></i>
 								</span>
-								<span>And el usuario completa los datos personales nombre Abril apellido Farfan codigo 4139</span>
+								<span>And el usuario completa los datos personales nombre -1 apellido Saire codigo 753</span>
 							</div>
 				<div class="details"></div>
-							<div class="d-flex align-items-center justify-content-start then" title="CheckoutSteps.visualizaElResumenDeLaCompra()">
+							<div class="d-flex align-items-center justify-content-start then" title="CheckoutSteps.mensajeDeError(String)">
 								<span class="alert-icon pass-bg">
 									<i class="fa fa-check text-white"></i>
 								</span>
-								<span>Then el usuario visualiza el resumen de la compra</span>
-							</div>
-				<div class="details"></div>
-							<div class="d-flex align-items-center justify-content-start and" title="CheckoutSteps.validarResumenCompra()">
-								<span class="alert-icon pass-bg">
-									<i class="fa fa-check text-white"></i>
-								</span>
-								<span>And el resumen de compra es el correcto</span>
-							</div>
-				<div class="details"></div>
-							<div class="d-flex align-items-center justify-content-start and" title="CheckoutSteps.visualizarMensajeDeCompraExitosa()">
-								<span class="alert-icon pass-bg">
-									<i class="fa fa-check text-white"></i>
-								</span>
-								<span>And el usuario visualiza el mensaje de compra exitosa</span>
+								<span>Then el usuario visualiza el mensaje de error "Error: First Name is required"</span>
 							</div>
 				<div class="details"></div>
 					</div>
@@ -259,7 +253,7 @@
 			<ul class="tools text-right">
 				<li>
 					<a href="#">
-					<span class="badge badge-primary">2</span>
+					<span class="badge badge-primary">3</span>
 					</a>
 				</li>
 			</ul>
@@ -269,7 +263,7 @@
 				<li class="test-item">
 					<div class="open-test">
 						<div class="test-detail">
-							<p class="name">@Checkout</p>
+							<p class="name">@Carrito</p>
 							<p class="duration text-sm">2 tests</p>
 							<span class="datetime">
 							<span class='badge badge-success'>1</span>
@@ -281,7 +275,7 @@
 					</div>
 					<div class="test-contents d-none">
 						<div class="info">
-							<h4>@Checkout</h4>
+							<h4>@Carrito</h4>
 							<span status="pass" class='badge badge-success'>1 passed</span>
 							
 							
@@ -302,9 +296,9 @@
 											<i class="fa fa-check text-white"></i>
 										</div>
 									</td>
-									<td>23:41:10 p.ÿm.</td>
+									<td>09:32:36 a.Â m.</td>
 									<td class='linked' test-id='1'>
-										Compra de productos completa
+										Carrito de compras
 									</td>
 								</tr>
 								<tr class="tag-test-status" status="pass">
@@ -313,11 +307,11 @@
 											<i class="fa fa-check text-white"></i>
 										</div>
 									</td>
-									<td>23:41:10 p.ÿm.</td>
+									<td>09:32:36 a.Â m.</td>
 									<td class='linked' test-id='2'>
-										Compra completa y validaci¢n de datos
+										Compra fallida por nombre incompleto
 										<div class="">
-											<span class="badge badge-default">Compra de productos completa.Compra completa y validaci¢n de datos</span>
+											<span class="badge badge-default">Carrito de compras.Compra fallida por nombre incompleto</span>
 										</div>
 									</td>
 								</tr>
@@ -328,7 +322,7 @@
 				<li class="test-item">
 					<div class="open-test">
 						<div class="test-detail">
-							<p class="name">@Compra_completa</p>
+							<p class="name">@Smoke</p>
 							<p class="duration text-sm">1 tests</p>
 							<span class="datetime">
 							<span class='badge badge-success'>1</span>
@@ -340,7 +334,7 @@
 					</div>
 					<div class="test-contents d-none">
 						<div class="info">
-							<h4>@Compra_completa</h4>
+							<h4>@Smoke</h4>
 							<span status="pass" class='badge badge-success'>1 passed</span>
 							
 							
@@ -361,11 +355,59 @@
 											<i class="fa fa-check text-white"></i>
 										</div>
 									</td>
-									<td>23:41:10 p.ÿm.</td>
+									<td>09:32:36 a.Â m.</td>
 									<td class='linked' test-id='2'>
-										Compra completa y validaci¢n de datos
+										Compra fallida por nombre incompleto
 										<div class="">
-											<span class="badge badge-default">Compra de productos completa.Compra completa y validaci¢n de datos</span>
+											<span class="badge badge-default">Carrito de compras.Compra fallida por nombre incompleto</span>
+										</div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</li>
+				<li class="test-item">
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">@Compra_fallida_nombre</p>
+							<p class="duration text-sm">1 tests</p>
+							<span class="datetime">
+							<span class='badge badge-success'>1</span>
+							
+							
+							
+							</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="info">
+							<h4>@Compra_fallida_nombre</h4>
+							<span status="pass" class='badge badge-success'>1 passed</span>
+							
+							
+							
+						</div>
+						<table class='table table-sm mt-4'>
+							<thead>
+								<tr>
+									<th class="status-col">Status</th>
+									<th class="timestamp-col">Timestamp</th>
+									<th>TestName</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr class="tag-test-status" status="pass">
+									<td>
+										<div class='status-avatar pass-bg'>
+											<i class="fa fa-check text-white"></i>
+										</div>
+									</td>
+									<td>09:32:36 a.Â m.</td>
+									<td class='linked' test-id='2'>
+										Compra fallida por nombre incompleto
+										<div class="">
+											<span class="badge badge-default">Carrito de compras.Compra fallida por nombre incompleto</span>
 										</div>
 									</td>
 								</tr>
@@ -447,7 +489,7 @@
 					</div>
 				</div>
 				<div class="card-footer">
-					<div><small data-tooltip='100%'><b>8</b> steps passed</small></div>
+					<div><small data-tooltip='100%'><b>7</b> steps passed</small></div>
 					<div>
 						<small data-tooltip='0%'><b>0</b> steps failed, 
 						<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
@@ -502,7 +544,7 @@
 					<div class="media justify-content-between">
 						<div class="card-header">
 							<h6 class="card-title">Start</h6>
-							<h4 class="font-weight-light mt-4">dic 28, 2025 11:41:03 p.ÿm.</h4>
+							<h4 class="font-weight-light mt-4">dic 30, 2025 09:32:32 a.Â m.</h4>
 							<span class="text-semibold text-success font-size-15">
 						</div>
 						<div class="align-self-end">
@@ -518,7 +560,7 @@
 					<div class="media justify-content-between">
 						<div class="card-header">
 							<h6 class="card-title">Duration</h6>
-							<h4 class="font-weight-light mt-4">0h 0m 24s+957ms</h4>
+							<h4 class="font-weight-light mt-4">0h 0m 8s+692ms</h4>
 							<span class="text-semibold font-size-15">
 						</div>
 						<div class="align-self-end">
@@ -563,7 +605,7 @@
 						</thead>
 						<tbody>
 							<tr>
-								<td>@Checkout</td>
+								<td>@Carrito</td>
 								<td>1</td>
 								<td>0</td>
 								<td>0</td>
@@ -573,7 +615,17 @@
 								</td>
 							</tr>
 							<tr>
-								<td>@Compra_completa</td>
+								<td>@Smoke</td>
+								<td>1</td>
+								<td>0</td>
+								<td>0</td>
+								<td>0</td>
+								<td>
+									100%
+								</td>
+							</tr>
+							<tr>
+								<td>@Compra_fallida_nombre</td>
 								<td>1</td>
 								<td>0</td>
 								<td>0</td>
@@ -609,8 +661,8 @@
 		infoChild: 0,
 		debugChild: 0,
 		exceptionsChild: 0,
-		grandChildCount: 8,
-		passGrandChild: 8,
+		grandChildCount: 7,
+		passGrandChild: 7,
 		failGrandChild: 0,
 		fatalGrandChild: 0,
 		errorGrandChild: 0,
@@ -619,8 +671,8 @@
 		infoGrandChild: 0,
 		debugGrandChild: 0,
 		exceptionsGrandChild: 0,
-		eventsCount: 8,
-		passEvents: 8,
+		eventsCount: 7,
+		passEvents: 7,
 		failEvents: 0,
 		fatalEvents: 0,
 		errorEvents: 0,
@@ -633,7 +685,7 @@
 </script>
 <script>
 	var timeline = {
-	        "Compra de productos completa":18.017
+	        "Carrito de compras":5.04
 	};
 </script>
                 </div>
